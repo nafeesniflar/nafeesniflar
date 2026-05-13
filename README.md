@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Nafees Niflar 👋
 
-<!--
-**nafeesniflar/nafeesniflar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I am a Cyber Security undergraduate passionate about technology, ethical hacking, and digital security. I enjoy learning how systems work, identifying vulnerabilities, and improving security through hands-on practice and continuous learning.
 
-Here are some ideas to get you started:
+## 🔐 Interests
+- Ethical Hacking
+- Penetration Testing
+- Network Security
+- Digital Forensics
+- Malware Analysis
+- Cloud Security
+- Capture The Flag (CTF) Challenges
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 💻 Skills
+- Python Programming
+- Linux
+- Networking Fundamentals
+- Cybersecurity Basics
+- Web Application Security
+- Problem Solving
+
+## 📚 Currently Learning
+- Advanced Penetration Testing
+- Threat Detection & Analysis
+- Security Operations
+- Web Exploitation Techniques
+
+## 🎯 Goals
+My goal is to build a strong career in cybersecurity and contribute to creating secure and reliable digital systems.
+
+---
+⭐ Always learning, building, and exploring the world of Cyber Security.
 -->
