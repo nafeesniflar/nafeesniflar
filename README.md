@@ -29,6 +29,8 @@ I am a Cyber Security undergraduate passionate about technology, ethical hacking
 ## 🎯 Goals
 My goal is to build a strong career in cybersecurity and contribute to creating secure and reliable digital systems.
 
+## 🌟 Featured Project
+- [Wazuh Home Lab](https://github.com/nafeesniflar/WAZUH-HOME_LAB) — a defensive home lab for endpoint reporting health and file-integrity monitoring.
+
 ---
 ⭐ Always learning, building, and exploring the world of Cyber Security.
--->
